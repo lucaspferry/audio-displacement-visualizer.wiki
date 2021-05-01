@@ -1,5 +1,5 @@
 # Audio Displacement Visualizer
-![Audio Displacement Visualizer](https://drive.google.com/file/d/1l-4sToaN4_kL8bCjbrq11p6k-2OcVXLs/view?usp=sharing)
+![Audio Displacement Visualizer](https://ibb.co/0hqk62m)
 
 ##  General Info
 This add-on was created for my end project in the degree of Multimedia Engineering.
