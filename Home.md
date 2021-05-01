@@ -16,7 +16,7 @@ This add-on provides a way to create music visualizers using .wav files and disp
 
 ## Info
 * Short audio files work the best (< 5 minutes)
-* Use a reasonable sample rate
+* Use a reasonable sample amount (Add-on could become unresponsive)
 * Blender could get hung because of the size of the file and number of samples
 * On installation, Blender could appear as freezed (Open Blender console before installation to see progress) - It can take some time
 
