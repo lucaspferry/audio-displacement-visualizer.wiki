@@ -1,8 +1,8 @@
 # Audio Displacement Visualizer
-![Audio Displacement Visualizer](https://ibb.co/0hqk62m)
+![Audio Displacement Visualizer](https://github.com/lucaspferry/audio-displacement-visualizer/blob/main/Render%20Example.png)
 
 ##  General Info
-This add-on was created for my end project in the degree of Multimedia Engineering.
+This add-on was created for my end project in the degree of Multimedia Engineering at the University of Valencia.
 
 ## Use
 This add-on provides a way to create music visualizers using .wav files and displacement maps in Blender.
